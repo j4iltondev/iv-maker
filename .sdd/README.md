@@ -1,17 +1,15 @@
 # SDD — Spec-Driven Development
 
-Esta pasta organiza o desenvolvimento orientado por especificações. As especificações aprovadas descrevem o comportamento vigente do produto; cada mudança começa como uma proposta e registra seu desenho e plano antes da implementação.
+Esta pasta organiza especificações e mudanças de produto. As especificações aprovadas descrevem o comportamento vigente; mudanças relevantes registram proposta, desenho e tarefas antes da implementação. A orquestração e a classificação por risco estão descritas em `.ai/`.
 
 ## Fluxo
 
-1. Crie `.sdd/changes/<id-da-mudanca>/` para a mudança.
-2. Copie os modelos `proposal.md`, `design.md` e `tasks.md` de `templates/` para essa pasta e preencha-os.
-3. Revise e aprove a proposta e o desenho antes de implementar.
-4. Execute e marque as tarefas em `tasks.md`.
-5. Atualize ou crie as especificações afetadas em `specs/`.
-6. Ao concluir, mova a pasta da mudança para `archive/`.
-
-Para execução com agentes, consulte `.ai/README.md`; a orquestração coordena o trabalho, enquanto este diretório permanece como fonte de verdade para especificações e mudanças.
+1. Para funcionalidades ou mudanças relevantes, crie `.sdd/changes/<id-da-mudanca>/` e copie `proposal.md`, `design.md` e `tasks.md` de `templates/`.
+2. Registre problema, critérios, abordagem, impactos e tarefas. O desenho deve ser proporcional ao risco: uma decisão local pode ser registrada brevemente.
+3. Obtenha aprovação humana da proposta e do desenho aplicável antes de implementar mudanças de produto, arquitetura, dados, custo ou compatibilidade. Tarefas locais e reversíveis que já estejam cobertas por critérios aprovados podem usar registro mínimo, conforme `.ai/workflows/`.
+4. Execute tarefas atribuídas e registre verificações e resultados.
+5. Atualize ou crie especificações afetadas em `specs/`.
+6. Após revisão e aceite humano, mova a pasta SDD completa para `archive/`.
 
 Use nomes curtos em kebab-case, por exemplo `adicionar-login`. Mantenha cada especificação focada em uma capacidade do sistema.
 
@@ -19,5 +17,5 @@ Use nomes curtos em kebab-case, por exemplo `adicionar-login`. Mantenha cada esp
 
 - `specs/`: comportamento atual aprovado, organizado por capacidade.
 - `changes/`: mudanças em elaboração ou implementação.
-- `templates/`: modelos para manter propostas consistentes.
+- `templates/`: modelos para propostas, desenhos, tarefas e especificações.
 - `archive/`: mudanças concluídas, preservadas para histórico.
