@@ -27,10 +27,4 @@ O prefixo `hotfix/` não dispensa PR nem aprovações exigidas.
 
 ## Proteção da branch principal
 
-A configuração desejada para `main` é:
-
-- Exigir PR antes do merge, sem mínimo de aprovações ou checks obrigatórios nesta etapa.
-- Bloquear exclusão e force-push.
-- Aplicar as regras também a administradores, sem exceção de bypass.
-
-As regras efetivamente aplicadas devem ser verificadas nas configurações do GitHub. Este documento não configura nem comprova a proteção por si só. Se checks forem adotados futuramente, só torná-los obrigatórios após sua configuração e validação.
+Não há regra de proteção configurada para `main`. O fluxo de PR descrito acima é uma política de trabalho, não um bloqueio imposto pelo GitHub. Verifique as configurações do repositório antes de presumir qualquer proteção.
